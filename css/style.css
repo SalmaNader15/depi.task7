@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.task1{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    animation-name: scal;
+    animation-duration: 3s;
+}
+@keyframes scal {
+    0%{
+        background-color: aqua;
+        
+    }
+    25%{
+        background-color: cadetblue;
+        translate: 200px 0px;
+    }
+    50%{
+        background-color: blue;
+        translate: 200px 200px;
+    }
+    75%{
+        background-color: blueviolet;
+        translate: 0px 200px;
+    }
+    100%{
+        background-color: cadetblue;
+        
+    }
+    
+}
